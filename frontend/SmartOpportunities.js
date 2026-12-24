@@ -3316,6 +3316,36 @@ const SmartOpportunitiesAlpacaUniverse = ({ backendUrl = DEFAULT_BACKEND }) => {
             return "Smart Opportunities v1.0";
           })()}
         </Text>
+        {Platform.OS === "web" && (
+          <View style={{ flexDirection: "row", gap: 12, marginTop: 4, alignItems: "center" }}>
+            <a
+              href="https://winstockoptions.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: "#60A5FA", fontSize: 10, textDecoration: "none", fontWeight: "600", letterSpacing: 0.5 }}
+            >
+              TraderValue EdgeOS signals ↗
+            </a>
+            <span style={{ color: "#374151", fontSize: 10 }}>·</span>
+            <a
+              href="https://winstockoptions.com/options-strategy/iron-condor"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: "#60A5FA", fontSize: 10, textDecoration: "none", fontWeight: "600", letterSpacing: 0.5 }}
+            >
+              Options strategies ↗
+            </a>
+            <span style={{ color: "#374151", fontSize: 10 }}>·</span>
+            <a
+              href="https://winstockoptions.com/sctr"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: "#60A5FA", fontSize: 10, textDecoration: "none", fontWeight: "600", letterSpacing: 0.5 }}
+            >
+              SCTR scanner ↗
+            </a>
+          </View>
+        )}
       </View>
     </View>
   );
