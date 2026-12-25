@@ -6,7 +6,8 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "vercel-build": "expo export -p web --output-dir dist && node -e \"fetch('https://api.indexnow.org/indexnow?url=https://www.usamarkets.lol&key=9db753f90f7b4cd297a0c29975511fb1&keyLocation=https://www.usamarkets.lol/9db753f90f7b4cd297a0c29975511fb1.txt').then(r=>console.log('IndexNow:',r.status)).catch(()=>{})\""
   },
   "dependencies": {
     "@expo/metro-runtime": "~3.1.3",
